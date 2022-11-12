@@ -12,9 +12,9 @@
 
 * While the feature branch is being implemented, if there are changes on develop branch, we should merge develop into the feature branch before merging it.
 
-* Changes on the `develop` branch triggers updating the docker image for staging. 
+* Changes on the `develop` branch trigger updating the docker image for staging. 
 
-* Changes on the `production` branch trigger updating the docker image for production. A few minutes later, the main branch will be live on production automatically.
+* Changes on the `production` branch trigger updating the docker image for production. A few minutes later, the `production` branch will be automatically live.
 
 * Each non-draft pull request has to be approved and pass the checks before it can be merged to develop. 
 
@@ -35,7 +35,17 @@ Code reviews should look at:
 
 ## Commit messages
 
-## Style
+Commits should follow these rules:
+
+* Separate subject from body with a blank line
+* Limit the subject line to 50 characters
+* Capitalize the subject line
+* Do not end the subject line with a period
+* Use the imperative mood in the subject line
+* Wrap the body at 72 characters
+* Use the body to explain what and why vs. how
+
+(taken from [cbeams](https://chris.beams.io/posts/git-commit/))
 
 ## Testing
 
